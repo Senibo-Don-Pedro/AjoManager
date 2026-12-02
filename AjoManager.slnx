@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml"/>
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Ajo.Api/Ajo.Api.csproj"/>
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Ajo.Tests/Ajo.Tests.csproj"/>
+  </Folder>
+</Solution>

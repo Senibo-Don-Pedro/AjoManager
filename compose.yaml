@@ -1,0 +1,16 @@
+﻿services:
+  postgres:
+    image: postgres:18
+    container_name: ajo-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ajo_local_password
+      POSTGRES_DB: ajo_manager
+    ports:
+      - "5432:5432"
+    volumes:
+      - ajo_pgdata:/var/lib/postgresql
+
+volumes:
+  ajo_pgdata:
