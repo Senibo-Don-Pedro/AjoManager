@@ -1,6 +1,7 @@
 using Ajo.Api.Model.Entity;
 
 using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 namespace Ajo.Api.Data;
 
@@ -19,7 +20,7 @@ public class AppDbContext : DbContext
 
     private static void ConfigureUser(ModelBuilder modelBuilder)
     {
-        var user = modelBuilder.Entity<User>();
+        EntityTypeBuilder<User> user = modelBuilder.Entity<User>();
 
         user.Property(x => x.Email).IsRequired().HasMaxLength(320);
         user.Property(x => x.PasswordHash).HasMaxLength(512);
